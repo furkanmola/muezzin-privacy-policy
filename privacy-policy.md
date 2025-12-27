@@ -19,5 +19,5 @@ The app may use third-party services (such as advertising providers) that have t
 
 6. Contact
 If you have any questions about this Privacy Policy, you can contact us at:
-email@example.com
+mogosoftofficial@gmail.com
 
